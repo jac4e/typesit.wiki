@@ -1,0 +1,103 @@
+[**typesit**](README.md)
+
+***
+
+# typesit
+
+## Enumerations
+
+- [PreOrderStatus](enumerations/PreOrderStatus.md)
+- [ProductCategories](enumerations/ProductCategories.md)
+- [ProductTypes](enumerations/ProductTypes.md)
+- [RefillMethods](enumerations/RefillMethods.md)
+- [RefillStatus](enumerations/RefillStatus.md)
+- [Roles](enumerations/Roles.md)
+- [StatsDateRange](enumerations/StatsDateRange.md)
+- [StockEntryType](enumerations/StockEntryType.md)
+- [TransactionType](enumerations/TransactionType.md)
+
+## Interfaces
+
+- [IAccount](interfaces/IAccount.md)
+- [IAccountPasswordForm](interfaces/IAccountPasswordForm.md)
+- [ICartItem](interfaces/ICartItem.md)
+- [ICartItemSerialized](interfaces/ICartItemSerialized.md)
+- [ICredentials](interfaces/ICredentials.md)
+- [IFinanceStats](interfaces/IFinanceStats.md)
+- [IInventoryStats](interfaces/IInventoryStats.md)
+- [IPreOrder](interfaces/IPreOrder.md)
+- [IRefill](interfaces/IRefill.md)
+- [IRefillForm](interfaces/IRefillForm.md)
+- [IStoreStats](interfaces/IStoreStats.md)
+- [ITaskLean](interfaces/ITaskLean.md)
+- [ITransaction](interfaces/ITransaction.md)
+- [ITransactionItem](interfaces/ITransactionItem.md)
+- [Log](interfaces/Log.md)
+
+## Type Aliases
+
+- [AnyProduct](type-aliases/AnyProduct.md)
+- [IAccountBaseForm](type-aliases/IAccountBaseForm.md)
+- [IAccountDocument](type-aliases/IAccountDocument.md)
+- [IAccountSettingsForm](type-aliases/IAccountSettingsForm.md)
+- [IAccountStats](type-aliases/IAccountStats.md)
+- [ICart](type-aliases/ICart.md)
+- [ICartSerialized](type-aliases/ICartSerialized.md)
+- [IPreOrderDocument](type-aliases/IPreOrderDocument.md)
+- [IPreOrderForm](type-aliases/IPreOrderForm.md)
+- [IProduct](type-aliases/IProduct.md)
+- [IProductDocument](type-aliases/IProductDocument.md)
+- [IProductForm](type-aliases/IProductForm.md)
+- [IRefillDocument](type-aliases/IRefillDocument.md)
+- [IRefillStats](type-aliases/IRefillStats.md)
+- [IStockEntry](type-aliases/IStockEntry.md)
+- [IStockEntryDocument](type-aliases/IStockEntryDocument.md)
+- [IStockEntryForm](type-aliases/IStockEntryForm.md)
+- [ITransactionDocument](type-aliases/ITransactionDocument.md)
+- [ITransactionForm](type-aliases/ITransactionForm.md)
+- [ITransactionStats](type-aliases/ITransactionStats.md)
+- [UnionKeys](type-aliases/UnionKeys.md)
+- [UnionKeysValues](type-aliases/UnionKeysValues.md)
+- [UnionValues](type-aliases/UnionValues.md)
+
+## Variables
+
+- [keysIAccount](variables/keysIAccount.md)
+- [keysIPreOrder](variables/keysIPreOrder.md)
+- [keysIProduct](variables/keysIProduct.md)
+- [keysIProductOrder](variables/keysIProductOrder.md)
+- [keysIProductStock](variables/keysIProductStock.md)
+- [keysIRefill](variables/keysIRefill.md)
+- [keysIRefillForm](variables/keysIRefillForm.md)
+- [keysIStockEntry](variables/keysIStockEntry.md)
+- [keysIStockEntryOverage](variables/keysIStockEntryOverage.md)
+- [keysIStockEntryPurchase](variables/keysIStockEntryPurchase.md)
+- [keysIStockEntrySale](variables/keysIStockEntrySale.md)
+- [keysIStockEntryShrinkage](variables/keysIStockEntryShrinkage.md)
+- [keysITransaction](variables/keysITransaction.md)
+
+## Functions
+
+- [getKeys](functions/getKeys.md)
+- [getObject](functions/getObject.md)
+- [getValues](functions/getValues.md)
+- [isIAccount](functions/isIAccount.md)
+- [isIAccountBaseForm](functions/isIAccountBaseForm.md)
+- [isIAccountPasswordForm](functions/isIAccountPasswordForm.md)
+- [isIAccountSettingsForm](functions/isIAccountSettingsForm.md)
+- [isICart](functions/isICart.md)
+- [isICartItem](functions/isICartItem.md)
+- [isICartSerialized](functions/isICartSerialized.md)
+- [isICredentials](functions/isICredentials.md)
+- [isIPreOrder](functions/isIPreOrder.md)
+- [isIPreOrderForm](functions/isIPreOrderForm.md)
+- [isIProduct](functions/isIProduct.md)
+- [isIProductDocument](functions/isIProductDocument.md)
+- [isIProductForm](functions/isIProductForm.md)
+- [isIRefill](functions/isIRefill.md)
+- [isIRefillForm](functions/isIRefillForm.md)
+- [isIStockEntry](functions/isIStockEntry.md)
+- [isIStockEntryDocument](functions/isIStockEntryDocument.md)
+- [isIStockEntryForm](functions/isIStockEntryForm.md)
+- [isITransaction](functions/isITransaction.md)
+- [isITransactionForm](functions/isITransactionForm.md)
